@@ -1,0 +1,22 @@
+.formacao {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.formacao li {
+   margin-bottom: 1rem;
+
+}
+
+
+.formacao li .title {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: .5rem;
+}

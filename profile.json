@@ -1,0 +1,62 @@
+{
+  "name": "Rosemary",
+  "photo": "https://avatars.githubusercontent.com/u/183142711?v=4",
+  "perfil": "Estudante de ADS",
+  "local": "São Paulo - SP",
+  "phone": "(11) 96666-6666",
+  "email": "exemplo@gmail.com",
+  "skills": {
+    "hardSkills": [
+      {
+        "name": "JavaScript",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/js.png"
+      },
+      {
+        "name": "CSS",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/css.png"
+      },
+      {
+        "name": "HTML",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/html.png"
+      },
+      {
+        "name": "GitHub",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/github.png"
+      },
+      {
+        "name": "Git",
+        "logo": "https://raw.githubusercontent.com/digitalinnovationone/js-developer-portfolio/main/data/imgs/git.png"
+      }
+    ],
+
+    "softSkills": [
+      "Empatia",
+      "Trabalho em equipe",
+      "Flexibilidade",
+      "Organização"
+    ]
+  },
+    "portfolio": [
+      {
+        "name": "Linkedin",
+        "url": "https://www.linkedin.com/in/rosemary-amaral-2908592b1/",
+        "linkedin": true
+      },
+      {
+        "name": "Github",
+        "url": "https://github.com/Rosemary0295",
+        "github": true
+      }
+    ],
+
+    "formacao": [
+      "Analise e Desenvolvimento de Sistemas",
+      "Desennvolvimento Web (front-end)"
+    ],
+
+    "idiomas": [
+      "Português",
+      "Inglês (básico)"
+    ]
+ 
+}
